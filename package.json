@@ -28,6 +28,7 @@
   "packageManager": "pnpm@10.11.0",
   "pnpm": {
     "overrides": {
+      "@libsql/isomorphic-ws>ws": "^8.23.0",
       "@esbuild-kit/core-utils>esbuild": "0.25.12",
       "tsx>esbuild": "0.28.1"
     },
