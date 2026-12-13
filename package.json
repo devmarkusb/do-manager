@@ -30,7 +30,8 @@
     "overrides": {
       "@libsql/isomorphic-ws>ws": "^8.23.0",
       "@esbuild-kit/core-utils>esbuild": "0.25.12",
-      "tsx>esbuild": "0.28.1"
+      "tsx>esbuild": "0.28.1",
+      "cross-spawn": "^7.1.2"
     },
     "onlyBuiltDependencies": [
       "esbuild"
